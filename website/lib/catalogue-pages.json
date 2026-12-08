@@ -736,22 +736,22 @@
   "complete2026": {
     "title": "Complete 2026",
     "pdf": "/catalogues/puttbrothers-2026.pdf",
-    "sourceSha256": "8c16d6a303fd28761a24e8a53f16e7513a336e5de10a1e19456091c821ee6b87",
+    "sourceSha256": "cd6f11ed2ca81cf397258539deef1be070d06bd5c85b7cfe75c108d542563d7d",
     "pages": [
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-01-900.webp",
+          "src": "/images/catalogues/complete2026-cd6f11ed2c/page-01-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 83398,
-          "sha256": "c27f6b1de2c58a495c1a57c66549d940628bf919824bf6dfb707969815b81348"
+          "bytes": 78732,
+          "sha256": "7ef399db4724b260fc78a7b4082d94e88df9b53eda03c43d67cd180426f23500"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-01-1800.webp",
+          "src": "/images/catalogues/complete2026-cd6f11ed2c/page-01-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 195328,
-          "sha256": "efa99bef21f1b481932d40452ed4a7865bcac57b38486571c6bcae5a9318a0d7"
+          "bytes": 180944,
+          "sha256": "00c84c3aa7b333c6b5cbe612680c0662e4ab60aed5255f57d2f5220f44b66713"
         }
       },
       {
