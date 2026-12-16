@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto'
 const manifest = JSON.parse(readFileSync(new URL('../lib/catalogue-pages.json', import.meta.url), 'utf8'))
 const digest = data => createHash('sha256').update(data).digest('hex')
 
-for (const [id, expectedPages] of [['minigolf', 33], ['tablegolf', 12], ['complete2026', 36]]) {
+for (const [id, expectedPages] of [['minigolf', 33], ['tablegolf', 12], ['complete2026', 40]]) {
   test(`${id} reader has every page and responsive WebP exports from the current PDF`, () => {
     const catalogue = manifest[id]
     const pdf = readFileSync(new URL(`../public${catalogue.pdf}`, import.meta.url))

@@ -736,50 +736,50 @@
   "complete2026": {
     "title": "Complete 2026",
     "pdf": "/catalogues/puttbrothers-2026.pdf",
-    "sourceSha256": "cd6f11ed2ca81cf397258539deef1be070d06bd5c85b7cfe75c108d542563d7d",
+    "sourceSha256": "7cbc0727ffe2c7c326a0a0389dadb8525c2fbbe0a6440f36b443e61ae57c8773",
     "pages": [
       {
         "900": {
-          "src": "/images/catalogues/complete2026-cd6f11ed2c/page-01-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-01-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 78732,
-          "sha256": "7ef399db4724b260fc78a7b4082d94e88df9b53eda03c43d67cd180426f23500"
+          "bytes": 70080,
+          "sha256": "79e537011df595a3bd755673da115dfeadafee0a611b96774b2237d5b2ffd66d"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-cd6f11ed2c/page-01-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-01-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 180944,
-          "sha256": "00c84c3aa7b333c6b5cbe612680c0662e4ab60aed5255f57d2f5220f44b66713"
+          "bytes": 156238,
+          "sha256": "e495a7a2095cbc2f82138cac26702f161466c70394fc18d0baa03d883e2182d0"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-02-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-02-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 83246,
-          "sha256": "540ee34db3324c3577355b7c26d432ed888c0f1a21fd914be0aef539bed1d843"
+          "bytes": 72940,
+          "sha256": "9c9b9b1550862d865e8bd78a415a5e3893724a9d4f86e968169afd811e92aab9"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-02-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-02-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 178324,
-          "sha256": "7ea04bcef85d76ca4df2c222b8ac9919fa495090787a289f4698aaa0fcda1768"
+          "bytes": 152852,
+          "sha256": "114e7810c77dffacd708fe323eb580dea31bd878a57feb420ce49a5a9cf8341a"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-03-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-03-900.webp",
           "width": 900,
           "height": 637,
           "bytes": 39718,
           "sha256": "51b886378363bc95a673853f1f56bc81f7efbc22cfb7b2b39be63d6138e6430b"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-03-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-03-1800.webp",
           "width": 1800,
           "height": 1274,
           "bytes": 95200,
@@ -788,530 +788,594 @@
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-04-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-04-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 84076,
-          "sha256": "3205c66523369c12f6f4a174d0a7a9a1b987825db82a14a8737e85e2c0993d3b"
+          "bytes": 84632,
+          "sha256": "972211de402344d59354e5a500dfb5e8be3598a190837762b1e34f4326cb48d1"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-04-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-04-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 226448,
-          "sha256": "0e24c9c27a109a4d682c2470a1e5945cf3ce802423ecdc1b9768f6c7ae9141c1"
+          "bytes": 231102,
+          "sha256": "e795b066a3f8a1384380244245ee9f8aba8bf9ef59828e55eacd02d1d132e69a"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-05-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-05-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 94336,
-          "sha256": "4275d342d70eb2394e884e8b02a13f3b0351146997eecbb330bbfcf31eef70a5"
+          "bytes": 76580,
+          "sha256": "970468b7c2806106f126cf51aecf41f5cb215744d12b1402955ddc0a0854e85d"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-05-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-05-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 220180,
-          "sha256": "f055261afbfd1f33dfc2e1f264ff60e29ba606a75edf84ade8fdf48128dc17c2"
+          "bytes": 167290,
+          "sha256": "e3c11cb1cbaedcbe70834312133f3f7b59552f05673555d00a3d1589212ef449"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-06-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-06-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 85574,
-          "sha256": "0b9b186e3c2973cff87a204f7e173ceaaf41d11726d3e9c29f25189eedd56d5e"
+          "bytes": 83268,
+          "sha256": "f6e8111cd87511359b2c650420d384b0c38934c632be8318df89b346347bec7d"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-06-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-06-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 205224,
-          "sha256": "9c35c623f2fd4a028fbdf9324ea1e3d0823f92038a60b4efc732793e481661c9"
+          "bytes": 188294,
+          "sha256": "0acc8702b4c4b0a959fa5989bec7b4056f995599ad14adf842c13eeebacd1756"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-07-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-07-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 96270,
-          "sha256": "44c32dbda797dc6a4b2327d3211e452d6fc0150c95ef76a13393ee39397c919d"
+          "bytes": 110386,
+          "sha256": "b1c0bf334d538e5e058db9ed56428f91bd97d8ec33b76355a050489ca27a5a75"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-07-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-07-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 263680,
-          "sha256": "ca0f6491fd4f64a1fc5b3af127544e6843ffe383e00de525e2a074ceab368a87"
+          "bytes": 248100,
+          "sha256": "2a62e54465d985cf059d21ede7c7e60fd0f77de190d617c073f63b5baa87a1f2"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-08-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-08-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 94906,
-          "sha256": "7850764e977d02c1d779f2ff3806c85439a6a2767d0174143678ca1bc33c9b5e"
+          "bytes": 73976,
+          "sha256": "26ae5d11d65d95aa7288054e7d1b4c25009a44ac728e6ee014eb534a4a93c524"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-08-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-08-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 237914,
-          "sha256": "9dbf6eb71c6c1bff3737bceb25b87dd477e70673fb3497ffcd454b50119501e3"
+          "bytes": 170306,
+          "sha256": "7c55ccb28a503722040da8f59dd50ff43f13fdcf76c587f6ca3d6924be6bcd01"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-09-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-09-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 96824,
-          "sha256": "6b1abdf911a4ce57edbdf579a78749866787ea051dafca4565ba219c77757006"
+          "bytes": 105662,
+          "sha256": "eac725b017ee5088afbbc38caa17f1d75ee38e4dd883ca0937ef0df49216213c"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-09-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-09-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 249980,
-          "sha256": "b35d990faaa3c28ef498d44d5f2a35c863ed75800ef1e48b9ffda26be7fbe4b1"
+          "bytes": 243022,
+          "sha256": "b2f992e217cdf411bd4f8cc2a2145119529aefdf203cce27b56d8b5003d581e3"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-10-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-10-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 87186,
-          "sha256": "316a2330f84577f141c22fdff44af08309b11fc874029a8d81a7c9e687aa4fb5"
+          "bytes": 76974,
+          "sha256": "7a891f465ac8fc5fc714a3feccb42c032d8885eea7a0ad45eb4cf94015963188"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-10-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-10-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 213262,
-          "sha256": "8c3542a52c43d0282bce80ee0e3948b6f5a1294daf7d13f9ab7b06d3a28876e2"
+          "bytes": 178054,
+          "sha256": "ab0ad03ce9165fde1e8624e46edb485abf72207bf2a2e9524a13ba5931b5fd06"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-11-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-11-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 81476,
-          "sha256": "a78ad09b2954d1ec079d6dd729cbcb8926f779931194bb55840e8bc56aa4c02c"
+          "bytes": 81244,
+          "sha256": "f11f6da706a62be1760311e31cb88a3334139e9cad833492df227a247eeac6fd"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-11-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-11-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 194536,
-          "sha256": "b127969b4fd1e5176ccd8aca5460ee02241d9dd2aa7917a6a7c8c040afdc5f49"
+          "bytes": 190764,
+          "sha256": "50cab2f97be07c3e9a2aef2c774a3da356f7fd33986623e995a70808cbbbfb0d"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-12-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-12-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 86214,
-          "sha256": "68d468021b395a3d6ae46eeaeab33ecac163966aac6b486daad3dfc3ea86d5c5"
+          "bytes": 81622,
+          "sha256": "e45586af559026ff15fd820f177390af0fd743fba4dd38b66218a98b83f07b72"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-12-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-12-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 209678,
-          "sha256": "fbcfad7110787fbf8e7d55b1a59160bfd698356c04a98ce16e23a7ae55c8e9ee"
+          "bytes": 183328,
+          "sha256": "8cfaf0bbe8ffd441522c851be9dfa92658099af0a62c0d0acba9eeac11719f83"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-13-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-13-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 85766,
-          "sha256": "9a2088272d0f1321271eb812f9de8ddd5fc79983822c29c01f88dda4d05d190a"
+          "bytes": 77784,
+          "sha256": "3d263b45b26a8324aa2847611a79dc1a15dbb7bc1a716aea9cc66765847d18ff"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-13-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-13-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 207056,
-          "sha256": "69958e86862822349d3815b16bad830fb677aa797d8f07b32c4bb7e777d5ed3e"
+          "bytes": 176460,
+          "sha256": "aa235776cbaca2a03744be567acdf08ccd2f0dfe8cd07b5a1148262dfd94215d"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-14-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-14-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 84776,
-          "sha256": "0646a8a55a3a2d2f4c82b2f816d7245dbd71621c2d413e5336966d1cc482f5d3"
+          "bytes": 76864,
+          "sha256": "dd3bce57021f40721b784582c8dbd313b891ee1c250d4841639e7e677d96c4e4"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-14-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-14-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 217042,
-          "sha256": "780dd49c8ee51c4c640790d5211bc905df2c2fce5766cd846961c5d1104e7465"
+          "bytes": 175126,
+          "sha256": "3c4c31ff932cff09b5366923317672f572e42d9f44032cc719aa6748dace349c"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-15-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-15-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 81840,
-          "sha256": "1a5bfa71c869ad7975a9293f689378c0cf09c9f9f6ab46e21dc04b8fb271c3d5"
+          "bytes": 75522,
+          "sha256": "3f412a0d88c02f2293ab844b802b76fb6205ffbfcaa2e4d1c7d4b200c47fc144"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-15-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-15-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 203594,
-          "sha256": "08654d7a74b63f3bedbf06db0bfb6505356dd678f39b014275f32a13ae10e162"
+          "bytes": 172862,
+          "sha256": "79b0569b71c84658950b3d658a75c4da083d06328016057c82c1c9e5dc0bb38d"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-16-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-16-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 99236,
-          "sha256": "60072a2991f761107275aec86616155fafd1d3104ea7e192e5a16a47cf541635"
+          "bytes": 74736,
+          "sha256": "74418b8f53c0d7dc8642741346cdfff017b52489c6ef3032a36819dbbbe53054"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-16-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-16-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 253908,
-          "sha256": "73dc2724449ef084deb75d9cdeb43d54cbc8b7fc55bf64f7969cf18ac73d75fa"
+          "bytes": 170552,
+          "sha256": "4613eb5191fe8818651ae416d931fef1c03bc5e3192fffd9df69d73485370b42"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-17-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-17-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 92316,
-          "sha256": "101fcfe288faa68fdc2ad0132281d0e049046440c1b361db47a3f876071e9235"
+          "bytes": 73024,
+          "sha256": "b00a23006528c6b47674ad62b9f531fc8fb400dae909436f9bbc9caf2726b042"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-17-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-17-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 228514,
-          "sha256": "69aeb7a8032269904f3f06ae53d2e96ddc17589de7accdccbaa73bb13e38247c"
+          "bytes": 167310,
+          "sha256": "0bffe3ef6892415dc6ca16774473320e6b2d99758aea4ac126a0ba8771b2330d"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-18-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-18-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 101088,
-          "sha256": "8cdc401629b98e6b2b02baef1f0dca83094429aa67397b1b589c7f1105e5c3b3"
+          "bytes": 71506,
+          "sha256": "2629620e8a0b06f80cd9bd6f93f173213d027f6cf084824f4387482ca8ba46d4"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-18-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-18-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 252152,
-          "sha256": "6f83b811b54866fc13615801a1a11f30b08fcad5bda7d426df5a486ab608c55d"
+          "bytes": 171088,
+          "sha256": "ad798d9adbb86c3c8b4851f0ff0d3726fcf84231addb429088295920ca8b02bf"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-19-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-19-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 79978,
-          "sha256": "8371bcb3cc28cdd60eaca68ffa79b1790def88dbcf3373e049befd2c95b13991"
+          "bytes": 71828,
+          "sha256": "7b898a058204f6633ef078742a2a36bc3a154a5354194de27ea01fa3b49d14d3"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-19-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-19-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 190406,
-          "sha256": "b2473e2c29518e6cad5327f96b518586270e0c996b107dbdf2928e423e051116"
+          "bytes": 161246,
+          "sha256": "97815e475d4a44b2aaa1f1692633cb31f740af9a89a0ab2494a3e62439ce6a19"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-20-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-20-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 98286,
-          "sha256": "7be1535c054f3c8e01450595bb90271c0c5524787a05c785370cccc7e45511b2"
+          "bytes": 84890,
+          "sha256": "57c2f12e4a0f28491df717401abf655fcc42eb0d9917bd553f0ab3267fee69e3"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-20-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-20-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 241184,
-          "sha256": "e2419ee69aaac2b5f2d0db39a0b7252e6b63edacbd4981208c602eec188a469e"
+          "bytes": 197024,
+          "sha256": "888bdcf528b959bccfa45320f06635e6b521d1dad21131b4702682dff457e1ff"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-21-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-21-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 94430,
-          "sha256": "ffda4f27f6dcc9b533488151b327bccb6e8f72f530dd7175516eea178480390b"
+          "bytes": 78306,
+          "sha256": "7e40f4d79ae11c02e5c92e2fca905931c5666fa000934a6a0c84b36add89137e"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-21-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-21-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 230020,
-          "sha256": "5f92bd5dcafdb6c82d338466fc2f6cb4758ec7baae236a8c29c6c6022dac0e70"
+          "bytes": 177592,
+          "sha256": "88be0b17c669ed94031040cc18039dcdd81f973ae2a81e9549d9555df4c7a951"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-22-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-22-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 94710,
-          "sha256": "bda4ce272bf4d1ee7e7ca7c90522f5e6ce4381a4b65186534260c1cd643b1640"
+          "bytes": 89086,
+          "sha256": "b7b73df3aa01a0a19a5edad1e7591c48e242c240462330d2375f2b421ac7f51f"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-22-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-22-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 237152,
-          "sha256": "9d858e3fd36d982c48c1cd3ce04fad75cabd4a351d0db84ff019a7595daaa5ce"
+          "bytes": 206604,
+          "sha256": "8dafca3c63014b4af32ea6198aaa3bb0b58c309096e4162ad7409bbf78a945c4"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-23-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-23-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 89784,
-          "sha256": "dde8708ed9d85e1546e792cf9b34d2b9a424dee0705bb858da9d790db2175f92"
+          "bytes": 70784,
+          "sha256": "3918fe942f6350c17bc5319e83c678e35ba4c1435d34d6443d4933e0d8e572bb"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-23-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-23-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 225254,
-          "sha256": "5e126a26d33f7b9cbab49bbc4e482881317f51f1da6965344a84c1f0f273a79b"
+          "bytes": 161742,
+          "sha256": "443c60dadea388c01c8eaeb3eaaed7148fa020ae1034df3d20d23d29a1c25f21"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-24-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-24-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 99376,
-          "sha256": "e26fe16b5439cb4127f385e968eede36e8e1c436cd9d9fc040345c4b9442a42b"
+          "bytes": 84050,
+          "sha256": "3fae4f503cc85e48730ea78662e562616fc667910bb0b41a189b8a6e7cb4d2f6"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-24-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-24-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 263720,
-          "sha256": "edb420a0aad7c29843368738736dd758267563523464f258b7adcba57641da95"
+          "bytes": 191148,
+          "sha256": "4b38a1eb09b33e4b185a670e1fcaf4018cb327ea677d3ad7559ad9af086e3d09"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-25-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-25-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 94904,
-          "sha256": "66cd7077cd82719863281fa180cc5ac9325f12039e2d2ba0d1db8a5f2bad7dc7"
+          "bytes": 86912,
+          "sha256": "7211172c43576252afebb4278c6b735f5a62f0a1669cad6069b624b3988e9f18"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-25-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-25-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 239670,
-          "sha256": "ed71667ecdf1464bc782a6e5f12bb660ee5c4ec18f23b23508520605f5caf9bb"
+          "bytes": 194630,
+          "sha256": "3dd78ddd46041936f2561cd123ca856a7edcb743612d2b0ef8bc708049d57b25"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-26-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-26-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 92660,
-          "sha256": "37291938145cf7d0a9581ef88a90b3bf45d80703d4e31ff3e30153406f9e69fe"
+          "bytes": 79532,
+          "sha256": "94b34b6a015b565213a2b147d3cdba0a96768e3377bd48de05b7d5d5f16b8af2"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-26-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-26-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 230340,
-          "sha256": "4c7e972cdc2aa2e78131c92f081672a1b13c3254912ef0f92a3f35d27f8ba3e5"
+          "bytes": 181560,
+          "sha256": "557f69bdbae49af3057a6e45b811c8deb583a4073d7c642878a6abb43cbbdd67"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-27-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-27-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 99692,
-          "sha256": "e63fcf864ab62715fdbf9da35666313fe2b87583289862b70d707d7438514c94"
+          "bytes": 76418,
+          "sha256": "48f8c1f1c8eb2e2145ed94c44a2d0af302d736016d99879c20f2bacff7d0f9d0"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-27-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-27-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 264854,
-          "sha256": "e18b76526613737b8d472be3dd9bab627f0ed824f3bbdb06f62713f3fe506cd8"
+          "bytes": 180176,
+          "sha256": "1619037da52a94b4b20609b08d67dc156633d8af016d8c3a9b59fc629588bd9c"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-28-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-28-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 97902,
-          "sha256": "5c94833a89977f7dcee07c5eec3967726322a1aec272d1c2969548ebd0e6a0d9"
+          "bytes": 86864,
+          "sha256": "7519df5e9daa8825005149193139fc56cf95c47a66278edff1887781c58d5321"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-28-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-28-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 256336,
-          "sha256": "c976600dfaa3659f401dfdcfc547c6dd8910a02238340e1bc30f74879dae56b1"
+          "bytes": 206602,
+          "sha256": "1a2c3ae12cf886cc5cfd9a3496102d956667b81e2d9bb2da5a6d2eecbd40b3e0"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-29-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-29-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 84006,
-          "sha256": "145e732470d2dffa699b8eb21fd8fcb7865ee3c9fe71a0f0fd16afeb0021dffc"
+          "bytes": 76236,
+          "sha256": "43769d86bc3afe4cbacb69b1f604a4a61621a894b185fbe8d985c261ed48951e"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-29-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-29-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 217468,
-          "sha256": "2460f3abc54261dca19f11dff880968817bb6b5cf9901b19456d6b7ab0e4cda3"
+          "bytes": 175640,
+          "sha256": "55da2e96ce1476e5867e88cefb3e806ccd99d457e2c1c4c32a8ec46113b79576"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-30-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-30-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 97766,
-          "sha256": "78f16febe0b7bd7f3281b8f6bb576dcc4e88263f75ba7bbabc9c1e371200fd23"
+          "bytes": 81420,
+          "sha256": "ec5e7ff449199fe8f9d8c663b04041ff9064d795eee43004bbd6193702f6d382"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-30-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-30-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 241776,
-          "sha256": "27d363a6415992f1f5d69e9b74413b6f0a16861a26f8a35956576e701323bb1a"
+          "bytes": 188402,
+          "sha256": "bd0543acf557e1e8a5a4de7fab01139fee44b35542d0372379a4b6fe60255d34"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-31-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-31-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 84250,
-          "sha256": "b76acefa79c9f319320299f1fa264b7723e6e095ae6d766466794588af504167"
+          "bytes": 84588,
+          "sha256": "c4c2e9ea2be099a82dcc36b4a59aa36413eb6a8ceafa1d493e0954e1d172904b"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-31-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-31-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 210432,
-          "sha256": "a6aee6059b84bfa68537874c9d564b0a3a87f31d9bc85eb758607b289f3e991c"
+          "bytes": 199496,
+          "sha256": "a55cac3c48f8b4fbcf1ec8e9ea4b34950d9129526b65119b7d66180911976a06"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-32-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-32-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 93972,
-          "sha256": "91a84461d398b1012a59c89dac735145a9dd75c9751702f568088bf9e657be7b"
+          "bytes": 82810,
+          "sha256": "28b38776fac27f03f130f289259f0cb79619dab23b687cb9e9b1cb353cdbfe0c"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-32-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-32-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 231034,
-          "sha256": "96a2e33fe60755d8b2b4431575be622058eab946b913f82a01085114f761ab9d"
+          "bytes": 191410,
+          "sha256": "3fbfb9c4cfc6defa956b0bdf72ddd043be39a3cbc52de3921ee30c18e738285c"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-33-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-33-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 88732,
-          "sha256": "f39e79788cc51218f2c4cf44a6d03bdc1bd7d57dc65106d8306ca7c1b2d3fd00"
+          "bytes": 69346,
+          "sha256": "0a1ddcfe2e564a155a461057f832b54a891e316a57b67fa049ec471132389cf9"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-33-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-33-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 216946,
-          "sha256": "4151c2a493f48f467fdc6cccbf04faced59a282a0585f6034b2036566771e9b2"
+          "bytes": 162802,
+          "sha256": "7e9f8577abe6eef4d67846bb828af3bbfec08949cb87562bcb4b196ddf285a4f"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-34-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-34-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 78218,
-          "sha256": "b516f45aa6cc9ee2d9732ff8ebc34b66eda45438c2c9d6270fc0e0aecf2324c7"
+          "bytes": 83792,
+          "sha256": "742c63413b108d3ffbf6afb0163620a52ede5f3e2e3bf5a59c23602945e2dd4c"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-34-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-34-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 206866,
-          "sha256": "5d7e238dcf4660fbcaff35185179b000187b1b56f2f15a0bf934c1386d51855f"
+          "bytes": 192368,
+          "sha256": "299718822102a51599f5dac1c19841d7ff0b09764d4b532aac5d454f82d0a517"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-35-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-35-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 81520,
-          "sha256": "ed80e743cbf65167c6e22384442aaf5aaae9d630baebbf4e5c85aec5d09b642b"
+          "bytes": 74874,
+          "sha256": "42d3c4b415b88262c57e4e1f2ecbe14be61272dc3f939c4f1cd346954e54c4cc"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-35-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-35-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 220078,
-          "sha256": "dfddbf587fedb2da92e0e1214e8499e4e3f14704c2f48c389289907520f3c2f5"
+          "bytes": 171040,
+          "sha256": "6add2b92685bc4d3a3527264368304427a8a1481dfe544de97a036248b3d27f2"
         }
       },
       {
         "900": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-36-900.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-36-900.webp",
           "width": 900,
           "height": 637,
-          "bytes": 86698,
-          "sha256": "0643024fdbb448bccdbea052c288d2a2d87898928872c6158bf0676bb276c71c"
+          "bytes": 83568,
+          "sha256": "04d9d867dca522398025ff0ac7a501cb73772c94fda647148526544605923fb4"
         },
         "1800": {
-          "src": "/images/catalogues/complete2026-8c16d6a303/page-36-1800.webp",
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-36-1800.webp",
           "width": 1800,
           "height": 1274,
-          "bytes": 209942,
-          "sha256": "9d31df5edf50e2f0d451011787cb71f139e3e71a63f1a6982efdcb32a6d34b01"
+          "bytes": 190128,
+          "sha256": "bdb8a2f9385008587169ed4732358a28f42da666c67950defbaf93b16d66358c"
+        }
+      },
+      {
+        "900": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-37-900.webp",
+          "width": 900,
+          "height": 637,
+          "bytes": 77174,
+          "sha256": "1e1a30b3e0cd677e9c4f8fb8a22296a8f02bb32cc8df29a69a66411ba78f4c20"
+        },
+        "1800": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-37-1800.webp",
+          "width": 1800,
+          "height": 1274,
+          "bytes": 177512,
+          "sha256": "c49214315b55493742fdbf01e3bbb8d6d15c685a8bab47c64fcc2151a7355c19"
+        }
+      },
+      {
+        "900": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-38-900.webp",
+          "width": 900,
+          "height": 637,
+          "bytes": 68790,
+          "sha256": "9ca7078dbb585c27d2f3f96aba603c500d63cbb2484e52a2c04976924de359cc"
+        },
+        "1800": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-38-1800.webp",
+          "width": 1800,
+          "height": 1274,
+          "bytes": 169882,
+          "sha256": "48d28565bfde647540ec15094f908972cbcd09bfde98185046ebd24f95741066"
+        }
+      },
+      {
+        "900": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-39-900.webp",
+          "width": 900,
+          "height": 637,
+          "bytes": 79690,
+          "sha256": "a97fac2700eab8e61c45823857c51137050ca073c94b21bd6375c6b9514cdf7e"
+        },
+        "1800": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-39-1800.webp",
+          "width": 1800,
+          "height": 1274,
+          "bytes": 191666,
+          "sha256": "a20c6cc41e8197ef8c5c5d6433d7ca91b08496bcbeee6eb09d3bdb656aa3febf"
+        }
+      },
+      {
+        "900": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-40-900.webp",
+          "width": 900,
+          "height": 637,
+          "bytes": 84522,
+          "sha256": "ea226f214eba72451b8f4e045910575aa1688cad546e40d901122734f62083c5"
+        },
+        "1800": {
+          "src": "/images/catalogues/complete2026-7cbc0727ff/page-40-1800.webp",
+          "width": 1800,
+          "height": 1274,
+          "bytes": 192548,
+          "sha256": "967b396bc84b28c1158527e3d7687a9da2c93e2d89e5b6ba841f7ee2f99afa0a"
         }
       }
     ]
