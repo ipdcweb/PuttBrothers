@@ -1,11 +1,12 @@
 import { BookOpen } from "lucide-react"
 import { CatalogueViewer } from "@/components/v2/catalogue-viewer"
+import { latestCatalogueId } from "@/lib/catalogue-sharing"
 import "./catalogue-banner.css"
 
 export function CatalogueBanner() {
   return (
     <CatalogueViewer
-      catalogueId="complete2026"
+      catalogueId={latestCatalogueId}
       label="View catalogue"
       trigger={
         <button type="button" className="pb-full-catalogue" aria-label="View the complete 2026 catalogue">

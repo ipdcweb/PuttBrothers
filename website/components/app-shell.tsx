@@ -12,7 +12,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname()
   const isPlannerRoute = pathname?.startsWith("/layout-planner")
 
-  if (isPlannerRoute) {
+  if (isPlannerRoute || pathname === "/catalog" || pathname === "/catalog/") {
     return <>{children}</>
   }
 
