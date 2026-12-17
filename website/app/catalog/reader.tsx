@@ -4,13 +4,13 @@ import Image from "next/image"
 import Link from "next/link"
 import { useEffect, useRef, useState, type CSSProperties } from "react"
 import {
-  ArrowUpRight, Check, ChevronLeft, ChevronRight, Download, LayoutGrid,
-  Link as LinkIcon, Maximize, Minimize, ZoomIn, ZoomOut,
+  ArrowUpRight, ChevronLeft, ChevronRight, Download, LayoutGrid,
+  Maximize, Minimize, ZoomIn, ZoomOut,
 } from "lucide-react"
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTrigger } from "@/components/ui/dialog"
 import { useCatalogueReader } from "@/components/v2/catalogue-viewer"
 import { latestCatalogueId } from "@/lib/catalogue-sharing"
-import { ModalHeading, ShareCatalogue, useCopy } from "./share"
+import { ModalHeading, ShareCatalogue } from "./share"
 import "./reader.css"
 
 type Reader = ReturnType<typeof useCatalogueReader>
@@ -51,7 +51,6 @@ function PagePicker({ catalogue, page, ready, moveTo }: Pick<Reader, "catalogue"
 
 export function CatalogueReader({ edition, url }: { edition: string; url: string }) {
   const { catalogue, page, total, ready, scale, moveTo, onKeyDown, setZoom, slides } = useCatalogueReader(latestCatalogueId)
-  const { status, copy } = useCopy()
   const [fullscreen, setFullscreen] = useState(false)
   const [focusMode, setFocusMode] = useState(false)
   const expanded = fullscreen || focusMode
@@ -94,17 +93,10 @@ export function CatalogueReader({ edition, url }: { edition: string; url: string
         </Link>
         <h1>{edition} Catalogue</h1>
         <div className="pb-reader-actions">
-          <button className="pb-reader-action pb-reader-copy" aria-label="Copy link" title="Copy link" onClick={() => copy(url)}>
-            {status === "copied" ? <Check /> : <LinkIcon />}<span>{status === "copied" ? "Copied!" : "Copy link"}</span>
-          </button>
           <ShareCatalogue edition={edition} url={url} cover={cover} total={total} />
           <Link href="/" prefetch={false} className="pb-reader-action pb-reader-visit" aria-label="Visit website" title="Visit website">
             <span>Visit website</span><ArrowUpRight />
           </Link>
-        </div>
-        <div role="status" className={status === "failed" ? "pb-reader-notice" : "sr-only"}>
-          {status === "copied" && "Link copied"}
-          {status === "failed" && "Copy the link from your browser’s address bar."}
         </div>
       </header>
 

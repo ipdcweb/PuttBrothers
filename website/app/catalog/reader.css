@@ -72,18 +72,6 @@
 .pb-reader-green { background: var(--reader-green); color: white; font-weight: 750; padding-inline: 1.15em; }
 .pb-reader-visit { color: var(--pb-yellow); border: 2px solid; }
 .pb-reader-yellow, .pb-reader-turn { background: var(--pb-yellow); color: var(--reader-dark); font-weight: 800; }
-.pb-reader-notice {
-  position: absolute;
-  z-index: 4;
-  top: 72px;
-  right: 12px;
-  max-width: calc(100% - 24px);
-  background: white;
-  color: var(--reader-dark);
-  border-radius: .5rem;
-  padding: 1rem;
-  box-shadow: 0 5px 20px #0004;
-}
 
 /* Fit the printed page inside the stage. Size the actual Swiper zoom target
    rather than stretching the surrounding space during a pinch or drag. */
@@ -170,11 +158,11 @@
   .pb-reader-zoom button { padding-inline: 6px; }
 }
 @media (max-width: 620px) {
-  .pb-reader-copy span, .pb-reader-visit span, .pb-reader-label { display: none; }
+  .pb-reader-visit span, .pb-reader-label { display: none; }
   .pb-reader-header, .pb-reader-toolbar { padding-inline: 8px; gap: 4px; }
   .pb-reader-actions { gap: 6px; }
   .pb-reader-green { padding-inline: .78em; }
-  .pb-reader-copy, .pb-reader-visit, .pb-reader-pdf { padding-inline: 0; }
+  .pb-reader-visit, .pb-reader-pdf { padding-inline: 0; }
   .pb-reader-actions svg, .pb-reader-toolbar svg { width: 22px; height: 22px; }
   .pb-reader-toolbar { display: flex; }
   .pb-reader-count { padding: 0; margin: 0; border: 0; font-size: .85rem; }
