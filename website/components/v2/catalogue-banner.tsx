@@ -13,7 +13,7 @@ export function CatalogueBanner() {
           <span>
             <span className="pb-full-catalogue__eyebrow">Explore the latest collection</span>
             <strong>The complete 2026 collection</strong>
-            <small>Explore the full Putt Brothers product catalogue · PDF, 10.6 MB</small>
+            <small>Explore the full Putt Brothers product catalogue · PDF, 10.9 MB</small>
           </span>
           <span className="pb-full-catalogue__action">View catalogue<BookOpen size={22} aria-hidden="true" /></span>
         </button>
